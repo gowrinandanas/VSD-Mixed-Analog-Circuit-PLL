@@ -9,6 +9,7 @@ This week focused on understanding the architecture and operation of a Phase-Loc
 ## What is a PLL?
 
 A Phase-Locked Loop (PLL) is a feedback control system used to generate an output clock whose frequency and phase are synchronized with a reference clock.
+<img width="602" height="298" alt="Picture1" src="https://github.com/user-attachments/assets/bb2d9f15-b2aa-4932-8f7f-4e401a8788c5" />
 
 PLLs are widely used in:
 
